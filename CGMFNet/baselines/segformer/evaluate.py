@@ -18,8 +18,8 @@ def parse_args():
     parser.add_argument('--checkpoint', default='./models/best_model.pth', type=str)
     parser.add_argument('--csv_out', default='./eval_results.csv', type=str)
     parser.add_argument('--vis_dir', default='./vis_results', type=str)
-    parser.add_argument('--input_height', default=240, type=int)
-    parser.add_argument('--input_width', default=320, type=int)
+    parser.add_argument('--input_height', default=480, type=int)
+    parser.add_argument('--input_width', default=640, type=int)
     parser.add_argument('--num_classes', default=2, type=int)
     parser.add_argument('--class_id', default=1, type=int)
     parser.add_argument(
