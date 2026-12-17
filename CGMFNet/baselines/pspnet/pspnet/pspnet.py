@@ -195,7 +195,7 @@ if __name__ == '__main__':
         pretrained=False,
     )
     network.train()
-    sample = torch.randn(1, 3, 240, 320)
+    sample = torch.randn(8, 3, 480, 640)
     prediction = network(sample)
     if isinstance(prediction, tuple):
         print(f'Main output: {prediction[0].shape}')
