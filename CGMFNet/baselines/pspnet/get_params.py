@@ -8,8 +8,8 @@ from pspnet.pspnet import PSPNet
 
 def parse_args():
     parser = argparse.ArgumentParser(description='Report PSPNet model complexity')
-    parser.add_argument('--input_height', default=240, type=int)
-    parser.add_argument('--input_width', default=320, type=int)
+    parser.add_argument('--input_height', default=480, type=int)
+    parser.add_argument('--input_width', default=640, type=int)
     parser.add_argument('--num_classes', default=2, type=int)
     parser.add_argument(
         '--backbone',
