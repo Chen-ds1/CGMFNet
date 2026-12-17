@@ -33,8 +33,8 @@ def parse_args():
     parser.add_argument('--mask_dir', default='./inputs/masks', type=str)
     parser.add_argument('--image_suffix', default='.png', type=str)
     parser.add_argument('--mask_suffix', default='.png', type=str)
-    parser.add_argument('--input_height', default=240, type=int)
-    parser.add_argument('--input_width', default=320, type=int)
+    parser.add_argument('--input_height', default=480, type=int)
+    parser.add_argument('--input_width', default=640, type=int)
     parser.add_argument('--num_classes', default=2, type=int)
     parser.add_argument('--ignore_index', default=None, type=int)
     parser.add_argument(
@@ -43,7 +43,7 @@ def parse_args():
         choices=['B0', 'B1', 'B2', 'B3', 'B4', 'B5'],
     )
     parser.add_argument('--epochs', default=100, type=int)
-    parser.add_argument('--batch_size', default=2, type=int)
+    parser.add_argument('--batch_size', default=8, type=int)
     parser.add_argument('--lr', default=1e-3, type=float)
     parser.add_argument('--weight_decay', default=1e-2, type=float)
     parser.add_argument('--val_split', default=0.1, type=float)
