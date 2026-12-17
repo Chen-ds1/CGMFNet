@@ -152,7 +152,7 @@ class SegFormer(nn.Module):
 if __name__ == '__main__':
     network = SegFormer(num_classes=2, backbone='B0')
     network.eval()
-    sample = torch.randn(1, 3, 240, 320)
+    sample = torch.randn(8, 3, 480, 640)
     with torch.inference_mode():
         prediction = network(sample)
     parameters = sum(parameter.numel() for parameter in network.parameters())
